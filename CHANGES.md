@@ -4,6 +4,7 @@ Labels (`NAME`/`SUBJECTO`/`PARTOF`) were changed in these maps. No coordinates w
 
 | Map | Old label | New label |
 |---|---|---|
+| -400 | Proto-Thai cultures | Northern Rong-Di tribes (Linhu, Loufan, Donghu) |
 | -300 | Italy | Roman Republic |
 | 500 | Jin Empire | Southern Qi |
 | 700 | Paekche | Silla |

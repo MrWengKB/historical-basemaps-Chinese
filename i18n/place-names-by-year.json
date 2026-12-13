@@ -25,10 +25,10 @@
   }
  },
  "-400": {
-  "Proto-Thai cultures": {
-   "en": "Proto-Thai cultures",
-   "note": "原数据此处的标注可能有误（待核实），暂按原标签翻译。",
-   "zh": "原始泰文化"
+  "Northern Rong-Di tribes (Linhu, Loufan, Donghu)": {
+   "en": "Northern Rong-Di tribes (Linhu, Loufan, Donghu)",
+   "note": "原数据此处标为“原始泰文化”（Proto-Thai cultures），已按史实更正；该多边形南部与周诸侯国重叠，疆界沿用原数据。",
+   "zh": "北方戎狄诸部（林胡、楼烦、东胡等）"
   }
  },
  "100": {

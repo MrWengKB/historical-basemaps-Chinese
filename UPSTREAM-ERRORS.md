@@ -22,6 +22,7 @@ Each entry rests on a well-established date given in the linked English Wikipedi
 
 | Map | Label (NAME) | Problem | Suggested label | Reference |
 |---|---|---|---|---|
+| -400 | `Proto-Thai cultures` | The polygon is in North China (lon 103–127, lat 34–44), north of Yan and Zhao. Proto-Tai peoples lived in South China (Lingnan / Southwest). c. 400 BCE this steppe belt was held by the Linhu and Loufan (Ordos, northern Shanxi) and the Donghu (north of Yan). The Xiongnu are first recorded in 318 BCE. The polygon's southern part also overlaps the Zhou states (see section 4). | `Northern Rong-Di tribes (Linhu, Loufan, Donghu)` | [Linhu](https://en.wikipedia.org/wiki/Linhu), [Loufan](https://en.wikipedia.org/wiki/Loufan), [Donghu people](https://en.wikipedia.org/wiki/Donghu_people), [Tai peoples](https://en.wikipedia.org/wiki/Tai_peoples) |
 | 500 | `Jin Empire` | The Jin dynasty ended in 420. The southern Chinese polygon in 500 is Southern Qi (479–502). | `Southern Qi` | [Jin dynasty (266–420)](https://en.wikipedia.org/wiki/Jin_dynasty_(266%E2%80%93420)), [Southern Qi](https://en.wikipedia.org/wiki/Southern_Qi) |
 | 700 | `Sui Empire` | The Sui ended in 618. China in 700 is Tang. | `Tang Empire` | [Sui dynasty](https://en.wikipedia.org/wiki/Sui_dynasty) |
 | 700 | `Paekche` | Baekje fell in 660. Its former territory is Silla's. | `Silla` | [Baekje](https://en.wikipedia.org/wiki/Baekje) |
@@ -69,7 +70,6 @@ The date problem is likely, but the right replacement, or whether the label is w
 
 | Map | Label | Concern |
 |---|---|---|
-| -400 | `Proto-Thai cultures` | The polygon is in North China (lon 103–127, lat 34–44), overlapping the Zhou states. It may be a misplaced polygon rather than a wrong label. |
 | 1279, 1300 | `Great Khanate` | Conventionally the Yuan dynasty (from 1271). This is a naming convention, not an error. |
 | 1492, 1500 | `Chagatai Khanate` | The polygon spans lon 65–141 and its centroid is in Mongolia (Northern Yuan territory). It probably needs a split. |
 | 1650, 1700 | `central Asian khanates` | The centroid is in Mongolia (≈117°E, 50°N). Khalkha Mongols? |
@@ -168,6 +168,7 @@ Renaming dates are on each country's English Wikipedia page.
 
 ## 4. Stale borders (label is right but the geometry is not updated)
 
+- -400: the `Proto-Thai cultures` polygon extends south to lat 34 and overlaps the Zhou states.
 - 700: Baekje and Goguryeo polygons still drawn after 660/668. The peninsula should be Unified Silla plus Balhae.
 - 1400: the whole Yuan extent is still drawn as one Mongol polygon over China.
 - 1492/1500: Mongolia is merged into the Chagatai Khanate polygon.
