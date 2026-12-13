@@ -6,6 +6,7 @@ This is a fork of [aourednik/historical-basemaps](https://github.com/aourednik/h
 
 - `i18n/place-names.json` / `.csv`: Chinese–English names for every polity in the maps.
 - `index.html`, `style.css`, `js/`, `favicon.svg`: a bilingual map viewer with a year selector.
+- Some `geojson/` labels were corrected where the polity did not exist at that date. Polygons were relabeled only, and no coordinates were changed. See [CHANGES.md](CHANGES.md) and [UPSTREAM-ERRORS.md](UPSTREAM-ERRORS.md).
 
 The original README follows.
 

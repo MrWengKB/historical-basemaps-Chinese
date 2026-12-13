@@ -10,62 +10,82 @@ the world got one pass over every label and the years it appears in, looking for
 anachronisms and misspellings. Native American and Aboriginal Australian group names
 (mostly from Native Land) were checked for spelling only.
 
+The fork [MrWengKB/historical-basemaps-Chinese](https://github.com/MrWengKB/historical-basemaps-Chinese) has already relabeled the confirmed cases (no coordinates changed). See its `CHANGES.md` for the exact list.
+
 Years are map years: `world_bc400.geojson` = -400, `world_1279.geojson` = 1279, and so on.
 
 ---
 
-## 1. Wrong polity for the year or place (label contradicts the geometry or the date)
+## 1. Wrong polity for the year (confirmed)
 
-| Map | Label (NAME) | Problem | Suggested label |
-|---|---|---|---|
-| -400 | `Proto-Thai cultures` | Polygon covers North China (lon 103–127, lat 34–44), overlapping the Zhou states. Tai cultures were in South China / SE Asia. | Northern Zhou states (Yan, Zhao) / Donghu, or move the polygon south |
-| 500 | `Jin Empire` | The Jin dynasty ended in 420. The southern Chinese polygon in 500 is Southern Qi. | `Southern Qi` |
-| 700 | `Sui Empire` | Sui ended in 618. All of China in 700 is Tang. | `Tang Empire` |
-| 700 | `Paekche`, `Koguryo` | Baekje fell in 660 and Goguryeo in 668. In 700 the peninsula is Unified Silla, and the north is Balhae (from 698). | `Silla`, `Balhae` (geometry also needs updating) |
-| 900 | `Tibetan Empire` | The Tibetan Empire collapsed c. 842. | `Tibet` / Tibetan principalities |
-| 1000, 1100 | `Korea` | Goryeo period (918–1392). | `Goryeo` |
-| 1000–1200 | `Nan Chao` | Nanzhao ended in 902. This is the Dali Kingdom (937–1253). | `Dali Kingdom` |
-| 1100 | `Kingdom of Sukhotai` | Sukhothai was founded c. 1238. | Khmer Empire / Lavo, or Mon states |
-| 1200 | `Liao` | Liao fell in 1125. North China in 1200 is the Jurchen Jin dynasty. | `Jin (Jurchen)` |
-| 1200 | `Imperial Japan (Fujiwara)` | The Kamakura shogunate began in 1185/1192. | `Japan (Kamakura)` |
-| 1200 | `Buyid dynasty`, `Buwayhid Emirates` | The Buyids ended in 1062. | Ghurids / Khwarazmians / Abbasids as applicable |
-| 1279, 1300 | `Great Khanate` | Conventionally the Yuan dynasty (1271–1368). | `Yuan dynasty` |
-| 1279–1400 | `Kediri` | Kediri ended in 1222. Java is Singhasari, then Majapahit (1293–). | `Singhasari` (1279), `Majapahit` (1300, 1400) |
-| 1300, 1400 | `Chola Empire` | The Chola dynasty ended in 1279. | Pandya / Vijayanagara / Delhi Sultanate as applicable |
-| 1400 | `Great Khanate` (SUBJECTO `Mongol Empire`) | Covers all of China (lon 81–141), but the Yuan fell in 1368. China in 1400 is Ming. Mongolia is the Northern Yuan. | `Ming Empire` for China, `Northern Yuan` for Mongolia |
-| 1400 | `Shogun Japan (Kamakura)` | Kamakura ended in 1333. | `Japan (Muromachi)` |
-| 1400 | `Pagan` | Pagan fell in 1297. | `Ava` / Burmese kingdoms |
-| 1400 | `Srivijaya Empire` | Srivijaya had collapsed by the late 13th–14th century. | `Majapahit` / Malay sultanates |
-| 1492, 1500 | `Chagatai Khanate` | The polygon spans Central Asia to lon 141 and its centroid is in Mongolia. Mongolia is the Northern Yuan. | Split: `Northern Yuan` and `Moghulistan` (Eastern Chagatai) |
-| 1650, 1700 | `central Asian khanates` | Centroid is in Mongolia (≈117°E, 50°N). | `Mongol khanates (Khalkha)` |
-| 1700 | `Post-Ming Warlords` | The Southern Ming and the Three Feudatories were gone by 1681–1683. | `Qing Empire` |
-| 1700 | `Dutch Formosa` | Dutch rule ended in 1662, and Taiwan was Qing from 1683. | `Qing Empire` |
-| 1914 | `Manchu Empire` | The Qing ended in 1912. | `Republic of China` |
-| 1930 | `White Russia` | The polygon covers the whole USSR (lon 26–180). | `USSR` |
-| 1930 | `Far Eastern SSR` | Merged into Soviet Russia in 1922. | `USSR` |
-| 1920 | `USSR` | The USSR was founded in December 1922. | `Soviet Russia (RSFSR)` |
-| -1500, -700 | `Kingdom of David and Solomon` | The united monarchy is c. 1000–930 BCE. | -1500: Canaanite city-states. -700: `Kingdom of Judah` (Israel fell in 722). |
-| -700 | `Hittites` | The Hittite Empire collapsed c. 1180 BCE. | Neo-Hittite states / Assyria / Phrygia |
-| -5000 | `Elam` | Elam is attested from c. 3200 BCE. | Susiana / pre-Elamite cultures |
-| -300 | `Italy` | | `Roman Republic` |
-| -100 | `Mauryan Empire` | Ended c. 185 BCE. | `Shunga Empire` / Indo-Greeks |
-| -100 | `Kushan Empire` | Founded c. 30 CE. | Indo-Scythians / Yuezhi |
-| 300, 400 | `Satavahanihara` | The Satavahanas ended c. 220 CE (and the name is misspelled, see section 3). | Vakatakas / Abhiras etc. |
-| 500 | `Western Roman Empire` | Ended in 476. | `Odoacer's / Ostrogothic Kingdom` |
-| 700 | `Sasanian Empire`, `Sasanian dependencies` | The Sasanians fell in 651. Persia is Umayyad in 700. | `Umayyad Caliphate` |
-| 700 | `Teotihuacan` | Teotihuacan collapsed c. 550. | — |
-| 1200 | `Fatimid Caliphate` | Ended in 1171. | `Ayyubid Sultanate` |
-| 1279–1400 | `Bulgar Khanate` (Volga) | Volga Bulgaria was conquered by the Mongols in 1236. | `Golden Horde` |
-| 1279–1400 | `Seljuk Caliphate` | The Seljuks were never a caliphate, and the Sultanate of Rum ended c. 1308. | `Sultanate of Rum` (1279, 1300). For 1400: Ottoman / Anatolian beyliks |
-| 1650–1800 | `Songhai` | The Songhai Empire fell in 1591. | `Pashalik of Timbuktu (Arma)` / Dendi |
-| 1650–1783 | `Austrian Empire` | Proclaimed in 1804. | `Habsburg Monarchy` |
-| 1800 | `Austrian Netherlands` | Annexed by France in 1795. | `France` |
-| 1000 | `Denmark-Norway` | The union dates from 1380/1524. | `Denmark`, `Norway` |
-| 1871–1880 | `Kingdom of Brazil` | | `Empire of Brazil` |
-| 1492 | `Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)` | The kingdom was unified in 1795. | Hawaiian chiefdoms |
-| 1492 | `Seminole Tribe of Florida (… Reservation)` ×5 | Modern reservations shown on the 1492 map. | Calusa / Tequesta / Ais etc. |
+Each entry rests on a well-established date given in the linked English Wikipedia article.
 
-## 2. Modern country names used for colonial-era maps
+| Map | Label (NAME) | Problem | Suggested label | Reference |
+|---|---|---|---|---|
+| 500 | `Jin Empire` | The Jin dynasty ended in 420. The southern Chinese polygon in 500 is Southern Qi (479–502). | `Southern Qi` | [Jin dynasty (266–420)](https://en.wikipedia.org/wiki/Jin_dynasty_(266%E2%80%93420)), [Southern Qi](https://en.wikipedia.org/wiki/Southern_Qi) |
+| 700 | `Sui Empire` | The Sui ended in 618. China in 700 is Tang. | `Tang Empire` | [Sui dynasty](https://en.wikipedia.org/wiki/Sui_dynasty) |
+| 700 | `Paekche` | Baekje fell in 660. Its former territory is Silla's. | `Silla` | [Baekje](https://en.wikipedia.org/wiki/Baekje) |
+| 700 | `Koguryo` | Goguryeo fell in 668. | Balhae (from 698) or Tang; see section 4 | [Goguryeo](https://en.wikipedia.org/wiki/Goguryeo) |
+| 900 | `Tibetan Empire` | The Tibetan Empire collapsed in 842 (Era of Fragmentation). | `Tibet` | [Tibetan Empire](https://en.wikipedia.org/wiki/Tibetan_Empire) |
+| 1000, 1100 | `Korea` | Goryeo period (918–1392). The upstream data already uses `Goryeo` in 1200. | `Goryeo` | [Goryeo](https://en.wikipedia.org/wiki/Goryeo) |
+| 1000–1200 | `Nan Chao` | Nanzhao ended in 902. This is the Dali Kingdom (937–1253). | `Dali Kingdom` | [Nanzhao](https://en.wikipedia.org/wiki/Nanzhao), [Dali Kingdom](https://en.wikipedia.org/wiki/Dali_Kingdom) |
+| 1200 | `Liao` | The Liao fell in 1125. North China in 1200 is the Jurchen Jin dynasty (1115–1234). | `Jin (Jurchen)` | [Liao dynasty](https://en.wikipedia.org/wiki/Liao_dynasty), [Jin dynasty (1115–1234)](https://en.wikipedia.org/wiki/Jin_dynasty_(1115%E2%80%931234)) |
+| 1200 | `Imperial Japan (Fujiwara)` | The Kamakura shogunate began in 1185. | `Japan (Kamakura)` | [Kamakura shogunate](https://en.wikipedia.org/wiki/Kamakura_shogunate) |
+| 1279, 1300 | `Kediri` | Kediri ended in 1222. East Java is Singhasari (1222–1292), then Majapahit (1293–). | 1279: `Singhasari`. 1300: `Majapahit`. | [Kediri Kingdom](https://en.wikipedia.org/wiki/Kediri_Kingdom), [Majapahit](https://en.wikipedia.org/wiki/Majapahit) |
+| 1400 | `Kediri` | As above. | `Majapahit` | same |
+| 1400 | `Great Khanate` (SUBJECTO `Mongol Empire`) | Covers all of China (lon 81–141), but the Yuan was driven from China in 1368. | Ming for China, Northern Yuan for Mongolia (needs a split) | [Yuan dynasty](https://en.wikipedia.org/wiki/Yuan_dynasty), [Northern Yuan](https://en.wikipedia.org/wiki/Northern_Yuan) |
+| 1400 | `Shogun Japan (Kamakura)` | The Kamakura shogunate ended in 1333. Muromachi (Ashikaga) shogunate from 1336. | `Japan (Muromachi)` | [Kamakura shogunate](https://en.wikipedia.org/wiki/Kamakura_shogunate) |
+| 1400 | `Pagan` | The Pagan Kingdom fell in 1297. | Ava / Burmese kingdoms | [Pagan Kingdom](https://en.wikipedia.org/wiki/Pagan_Kingdom) |
+| 1700 | `Post-Ming Warlords` | The Southern Ming ended in 1662 and the Revolt of the Three Feudatories in 1681. | Qing (`Manchu Empire`) | [Southern Ming](https://en.wikipedia.org/wiki/Southern_Ming), [Revolt of the Three Feudatories](https://en.wikipedia.org/wiki/Revolt_of_the_Three_Feudatories) |
+| 1700 | `Dutch Formosa` | Dutch rule ended in 1662, and Taiwan was annexed by the Qing in 1683. | Qing (`Manchu Empire`) | [Dutch Formosa](https://en.wikipedia.org/wiki/Dutch_Formosa) |
+| 1914 | `Manchu Empire` | The Qing ended in February 1912. | `Republic of China` | [Qing dynasty](https://en.wikipedia.org/wiki/Qing_dynasty) |
+| 1920 | `USSR` | The USSR was founded on 30 December 1922. | `Soviet Russia (RSFSR)` | [Soviet Union](https://en.wikipedia.org/wiki/Soviet_Union) |
+| 1930 | `White Russia` | The polygon covers the whole USSR (lon 26–180), and the 1930 map has no `USSR` feature. | `USSR` | geometry check |
+| 1930 | `Far Eastern SSR` | The Far Eastern Republic merged into Soviet Russia in November 1922. | `USSR` | [Far Eastern Republic](https://en.wikipedia.org/wiki/Far_Eastern_Republic) |
+| -300 | `Italy` | | `Roman Republic` | [Roman Republic](https://en.wikipedia.org/wiki/Roman_Republic) |
+| -700 | `Kingdom of David and Solomon` | The united monarchy is dated c. 1047–930 BCE. | Kingdoms of Israel and Judah (Israel fell to Assyria in 722 BCE) | [Kingdom of Israel (united monarchy)](https://en.wikipedia.org/wiki/Kingdom_of_Israel_(united_monarchy)) |
+| -700 | `Hittites` | The Hittite Empire collapsed c. 1180 BCE. | Neo-Hittite states | [Hittites](https://en.wikipedia.org/wiki/Hittites) |
+| 700 | `Sasanian Empire`, `Sasanian dependencies` | The Sasanian Empire fell in 651. | `Umayyad Caliphate` | [Sasanian Empire](https://en.wikipedia.org/wiki/Sasanian_Empire) |
+| 1200 | `Fatimid Caliphate` | Ended in 1171. Egypt in 1200 is Ayyubid. | `Ayyubid Sultanate` | [Fatimid Caliphate](https://en.wikipedia.org/wiki/Fatimid_Caliphate) |
+| 1200 | `Buyid dynasty`, `Buwayhid Emirates` | The Buyids ended in 1062. | (successor varies by area) | [Buyid dynasty](https://en.wikipedia.org/wiki/Buyid_dynasty) |
+| 1279–1400 | `Bulgar Khanate` (Volga) | Volga Bulgaria was conquered by the Mongols in 1236. | `Golden Horde` | [Volga Bulgaria](https://en.wikipedia.org/wiki/Volga_Bulgaria) |
+| 1279, 1300 | `Seljuk Caliphate` | The Seljuks were sultans, never caliphs. In Anatolia this is the Sultanate of Rum (to 1308). | `Sultanate of Rum` | [Sultanate of Rum](https://en.wikipedia.org/wiki/Sultanate_of_Rum) |
+| 1650–1783 | `Austrian Empire` | The Austrian Empire was proclaimed in 1804. | `Habsburg Monarchy` | [Austrian Empire](https://en.wikipedia.org/wiki/Austrian_Empire) |
+| 1800 | `Austrian Netherlands` | Annexed by France in 1795. | `France` | [Austrian Netherlands](https://en.wikipedia.org/wiki/Austrian_Netherlands) |
+| 1871–1880 | `Kingdom of Brazil` | Empire of Brazil, 1822–1889. | `Empire of Brazil` | [Empire of Brazil](https://en.wikipedia.org/wiki/Empire_of_Brazil) |
+| 1492 | `Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)` | The kingdom was unified in 1795. | Hawaiian chiefdoms | [Hawaiian Kingdom](https://en.wikipedia.org/wiki/Hawaiian_Kingdom) |
+| 1492 | `Seminole Tribe of Florida (… Reservation)` ×5 | Modern reservations (20th century) on the 1492 map. The Seminole formed in the 18th century. | Remove, or use pre-contact peoples | [Seminole](https://en.wikipedia.org/wiki/Seminole) |
+| 1650–1800 | `Songhai` | The Songhai Empire fell in 1591 (Battle of Tondibi). | Arma / Dendi (see section 1b) | [Songhai Empire](https://en.wikipedia.org/wiki/Songhai_Empire) |
+| 1300, 1400 | `Chola Empire` | The Chola dynasty ended in 1279. | (see section 1b) | [Chola dynasty](https://en.wikipedia.org/wiki/Chola_dynasty) |
+| -100 | `Mauryan Empire` | Ended c. 185 BCE. | (see section 1b) | [Maurya Empire](https://en.wikipedia.org/wiki/Maurya_Empire) |
+| -100 | `Kushan Empire` | The Kushan Empire dates from c. 30 CE. | (see section 1b) | [Kushan Empire](https://en.wikipedia.org/wiki/Kushan_Empire) |
+| 300, 400 | `Satavahanihara` | The Satavahanas ended in the early 3rd century. | (see section 1b) | [Satavahana dynasty](https://en.wikipedia.org/wiki/Satavahana_dynasty) |
+| 1100 | `Kingdom of Sukhotai` | The Sukhothai Kingdom was founded c. 1238. | (see section 1b) | [Sukhothai Kingdom](https://en.wikipedia.org/wiki/Sukhothai_Kingdom) |
+| 700 | `Teotihuacan` | Teotihuacan collapsed in the 6th century. | (see section 1b) | [Teotihuacan](https://en.wikipedia.org/wiki/Teotihuacan) |
+
+### 1b. Needs verification
+
+The date problem is likely, but the right replacement, or whether the label is wrong at all, needs a closer look.
+
+| Map | Label | Concern |
+|---|---|---|
+| -400 | `Proto-Thai cultures` | The polygon is in North China (lon 103–127, lat 34–44), overlapping the Zhou states. It may be a misplaced polygon rather than a wrong label. |
+| 1279, 1300 | `Great Khanate` | Conventionally the Yuan dynasty (from 1271). This is a naming convention, not an error. |
+| 1492, 1500 | `Chagatai Khanate` | The polygon spans lon 65–141 and its centroid is in Mongolia (Northern Yuan territory). It probably needs a split. |
+| 1650, 1700 | `central Asian khanates` | The centroid is in Mongolia (≈117°E, 50°N). Khalkha Mongols? |
+| 1400 | `Srivijaya Empire` | Srivijaya had declined by the 13th–14th century. Its successor in 1400 varies by area. |
+| 1300, 1400 | `Chola Empire`, -100 `Mauryan Empire` / `Kushan Empire`, 300/400 `Satavahanihara`, 1100 `Kingdom of Sukhotai`, 700 `Teotihuacan`, 1650–1800 `Songhai` | The dates are confirmed (see above), but the correct replacement label depends on the area the polygon covers. |
+| 500 | `Western Roman Empire` | The WRE ended in 476, but the 500 polygon lies in south-west Britain (lon −5.8 to −2), so it may be meant as sub-Roman Britain. |
+| 1400 | `Seljuk Caliphate` | The Sultanate of Rum was gone by 1308. The successor depends on the polygon (Ottoman? Karamanids?). |
+| 1000 | `Denmark-Norway` | The union dates from 1380 (personal union) / 1524. Check whether the polygon should be split. |
+| -1500 | `Kingdom of David and Solomon` | Too early (c. 1047–930 BCE). Canaanite city-states? |
+| -5000 | `Elam` | Elam is usually dated from c. 3200 BCE. Earlier Susiana cultures? |
+| 1492–1880 | `Papua New Guinea` | A modern name (1975), but the alternative is unclear. |
+| 1815 | `Somalia` | A modern name. Somali sultanates? |
+
+## 2. Modern country names used for colonial-era maps (confirmed)
+
+Renaming dates are on each country's English Wikipedia page.
 
 | Map | Label | Suggested label |
 |---|---|---|
@@ -82,7 +102,7 @@ Years are map years: `world_bc400.geojson` = -400, `world_1279.geojson` = 1279, 
 | 1945 | `Mali` | `French Sudan` |
 | 1920–1938, 1960 | `Guinea-Bissau` | `Portuguese Guinea` |
 | 1920–1945 | `Sudan` | `Anglo-Egyptian Sudan` |
-| 1945, 1960, 1994 | `Zaire` | 1945: `Belgian Congo`. 1960: `Congo (Léopoldville)`. 1994 is correct, but 2000+ should be `DR Congo`. |
+| 1945, 1960, 2000–2012 | `Zaire` | 1945: `Belgian Congo`. 1960: `Congo (Léopoldville)`. 2000+: `DR Congo` (renamed 1997). 1994 is correct. |
 | 1920, 1930 | `Zaire (Belgium)` | `Belgian Congo` |
 | 1815 | `Somalia` | Somali sultanates |
 | 1938, 1945 | `Israel` | `Mandatory Palestine` |
@@ -93,7 +113,7 @@ Years are map years: `world_bc400.geojson` = -400, `world_1279.geojson` = 1279, 
 | 1492–1880 | `Papua New Guinea` | New Guinea peoples / colonial names |
 | 1650–1945 | `Belize` | `British Honduras` (1650: Maya / Spanish claim) |
 | 1914–1960 | `Guyana` | `British Guiana` |
-| 1715–1800 | `United Kingdom` | `Kingdom of Great Britain` (UK from 1801) |
+| 1715, 1783, 1800 | `United Kingdom` | `Kingdom of Great Britain` (UK from 1 January 1801) |
 | 1930 | `United Kingdom of Great Britain and Ireland` | `… and Northern Ireland` (from 1922) |
 
 ## 3. Misspellings, encoding errors and junk values
@@ -152,7 +172,7 @@ Years are map years: `world_bc400.geojson` = -400, `world_1279.geojson` = 1279, 
 - 1400: the whole Yuan extent is still drawn as one Mongol polygon over China.
 - 1492/1500: Mongolia is merged into the Chagatai Khanate polygon.
 - 1650/1700: South China is still split off as "Post-Ming Warlords" in 1700.
-- 1914: China is still the Qing ("Manchu Empire") outline. Mongolia and Tibet are shown separately, which is fine for 1914.
+- 1914: China is still the Qing ("Manchu Empire") outline.
 - 1930: the Far Eastern SSR polygon still exists.
 
 ## 5. Index file

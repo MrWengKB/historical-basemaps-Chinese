@@ -1,218 +1,801 @@
 {
- "-200": {
-  "Han Empire": {
-   "zh": "西汉",
-   "en": "Western Han"
+ "-1": {
+  "Han": {
+   "en": "Western Han",
+   "zh": "西汉"
   }
  },
  "-100": {
   "Han Empire": {
-   "zh": "西汉",
-   "en": "Western Han"
+   "en": "Western Han",
+   "zh": "西汉"
   }
  },
- "-1": {
-  "Han": {
-   "zh": "西汉",
-   "en": "Western Han"
+ "-200": {
+  "Han Empire": {
+   "en": "Western Han",
+   "zh": "西汉"
   }
  },
- "100": {
-  "Han": {
-   "zh": "东汉",
-   "en": "Eastern Han"
-  }
- },
- "200": {
-  "Han": {
-   "zh": "东汉",
-   "en": "Eastern Han"
-  }
- },
- "300": {
-  "Jin": {
-   "zh": "西晋",
-   "en": "Western Jin"
-  }
- },
- "400": {
-  "Jin": {
-   "zh": "东晋",
-   "en": "Eastern Jin"
-  }
- },
- "500": {
-  "Jin Empire": {
-   "zh": "南齐",
-   "en": "Southern Qi",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "700": {
-  "Sui Empire": {
-   "zh": "唐朝",
-   "en": "Tang dynasty",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  },
-  "Paekche": {
-   "zh": "新罗",
-   "en": "Silla",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  },
-  "Koguryo": {
-   "zh": "渤海国",
-   "en": "Balhae",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "1000": {
-  "Song Empire": {
-   "zh": "北宋",
-   "en": "Northern Song"
-  },
-  "Korea": {
-   "zh": "高丽",
-   "en": "Goryeo"
-  },
-  "Nan Chao": {
-   "zh": "大理国",
-   "en": "Dali Kingdom"
-  }
- },
- "1100": {
-  "Song Empire": {
-   "zh": "北宋",
-   "en": "Northern Song"
-  },
-  "Korea": {
-   "zh": "高丽",
-   "en": "Goryeo"
-  },
-  "Nan Chao": {
-   "zh": "大理国",
-   "en": "Dali Kingdom"
-  }
- },
- "1200": {
-  "Song Empire": {
-   "zh": "南宋",
-   "en": "Southern Song"
-  },
-  "Nan Chao": {
-   "zh": "大理国",
-   "en": "Dali Kingdom"
-  },
-  "Liao": {
-   "zh": "金朝",
-   "en": "Jin dynasty (Jurchen)",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "1279": {
-  "Great Khanate": {
-   "zh": "元朝",
-   "en": "Yuan dynasty"
-  }
- },
- "1300": {
-  "Great Khanate": {
-   "zh": "元朝",
-   "en": "Yuan dynasty"
-  }
- },
- "1400": {
-  "Great Khanate": {
-   "zh": "明朝",
-   "en": "Ming dynasty",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  },
-  "Shogun Japan (Kamakura)": {
-   "zh": "日本（室町幕府）",
-   "en": "Japan (Muromachi shogunate)",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "1492": {
-  "Chagatai Khanate": {
-   "zh": "北元与察合台汗国",
-   "en": "Northern Yuan and Chagatai Khanate",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "1500": {
-  "Chagatai Khanate": {
-   "zh": "北元与察合台汗国",
-   "en": "Northern Yuan and Chagatai Khanate",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "1650": {
-  "Post-Ming Warlords": {
-   "zh": "南明",
-   "en": "Southern Ming"
-  },
-  "central Asian khanates": {
-   "zh": "蒙古及中亚诸汗国",
-   "en": "Mongol and Central Asian khanates"
-  }
- },
- "1700": {
-  "Post-Ming Warlords": {
-   "zh": "清朝",
-   "en": "Qing dynasty",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  },
-  "Dutch Formosa": {
-   "zh": "清朝（台湾）",
-   "en": "Qing Taiwan",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  },
-  "central Asian khanates": {
-   "zh": "蒙古及中亚诸汗国",
-   "en": "Mongol and Central Asian khanates"
-  }
- },
- "1914": {
-  "Manchu Empire": {
-   "zh": "中华民国",
-   "en": "Republic of China",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "1920": {
-  "Chinese Warlords": {
-   "zh": "中华民国（北洋政府）",
-   "en": "Republic of China (Beiyang)"
-  }
- },
- "1930": {
-  "Chinese Warlords": {
-   "zh": "中华民国",
-   "en": "Republic of China"
-  },
-  "White Russia": {
-   "zh": "苏联",
-   "en": "Soviet Union",
-   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
-  }
- },
- "1938": {
-  "Chinese warlords": {
-   "zh": "中华民国",
-   "en": "Republic of China"
-  }
- },
- "1945": {
-  "China": {
-   "zh": "中华民国",
-   "en": "Republic of China"
+ "-300": {
+  "Roman Republic": {
+   "en": "Roman Republic",
+   "note": "原数据此处标为“意大利”（Italy），已按史实更正；疆界沿用原数据。",
+   "zh": "罗马共和国"
   }
  },
  "-400": {
   "Proto-Thai cultures": {
-   "zh": "周诸侯国（北部）",
-   "en": "Zhou states (north)",
-   "note": "原数据在此误标为“原始泰文化”，按当时华北实际情况更正名称；疆界仍沿用原数据。"
+   "en": "Proto-Thai cultures",
+   "note": "原数据此处的标注可能有误（待核实），暂按原标签翻译。",
+   "zh": "原始泰文化"
+  }
+ },
+ "100": {
+  "Han": {
+   "en": "Eastern Han",
+   "zh": "东汉"
+  }
+ },
+ "1000": {
+  "Dali Kingdom": {
+   "en": "Dali Kingdom",
+   "note": "原数据此处标为“南诏”（Nan Chao），已按史实更正；疆界沿用原数据。",
+   "zh": "大理国"
+  },
+  "Denmark-Norway": {
+   "en": "Denmark and Norway",
+   "zh": "丹麦与挪威"
+  },
+  "Goryeo": {
+   "en": "Goryeo",
+   "note": "原数据此处标为“朝鲜”（Korea），已按史实更正；疆界沿用原数据。",
+   "zh": "高丽"
+  },
+  "Song Empire": {
+   "en": "Northern Song",
+   "zh": "北宋"
+  }
+ },
+ "1100": {
+  "Dali Kingdom": {
+   "en": "Dali Kingdom",
+   "note": "原数据此处标为“南诏”（Nan Chao），已按史实更正；疆界沿用原数据。",
+   "zh": "大理国"
+  },
+  "Goryeo": {
+   "en": "Goryeo",
+   "note": "原数据此处标为“朝鲜”（Korea），已按史实更正；疆界沿用原数据。",
+   "zh": "高丽"
+  },
+  "Song Empire": {
+   "en": "Northern Song",
+   "zh": "北宋"
+  }
+ },
+ "1200": {
+  "Ayyubid Sultanate": {
+   "en": "Ayyubid Sultanate",
+   "note": "原数据此处标为“法蒂玛王朝”（Fatimid Caliphate），已按史实更正；疆界沿用原数据。",
+   "zh": "阿尤布王朝"
+  },
+  "Dali Kingdom": {
+   "en": "Dali Kingdom",
+   "note": "原数据此处标为“南诏”（Nan Chao），已按史实更正；疆界沿用原数据。",
+   "zh": "大理国"
+  },
+  "Jurchen Jin": {
+   "en": "Jin dynasty (Jurchen)",
+   "note": "原数据此处标为“辽”（Liao），已按史实更正；疆界沿用原数据。",
+   "zh": "金朝"
+  },
+  "Shogun Japan (Kamakura)": {
+   "en": "Shogun Japan (Kamakura)",
+   "note": "原数据此处标为“日本（平安时代）”（Imperial Japan (Fujiwara)），已按史实更正；疆界沿用原数据。",
+   "zh": "日本（镰仓幕府）"
+  },
+  "Song Empire": {
+   "en": "Southern Song",
+   "zh": "南宋"
+  }
+ },
+ "1279": {
+  "Great Khanate": {
+   "en": "Yuan dynasty",
+   "zh": "元朝"
+  },
+  "Khanate of the Golden Horde": {
+   "en": "Khanate of the Golden Horde",
+   "note": "原数据此处标为“保加尔汗国”（Bulgar Khanate），已按史实更正；疆界沿用原数据。",
+   "zh": "金帐汗国"
+  },
+  "Singhasari": {
+   "en": "Singhasari",
+   "note": "原数据此处标为“谏义里王国”（Kediri），已按史实更正；疆界沿用原数据。",
+   "zh": "新柯沙里王国"
+  },
+  "Sultanate of Rum": {
+   "en": "Sultanate of Rum",
+   "note": "原数据此处标为“塞尔柱王朝”（Seljuk Caliphate），已按史实更正；疆界沿用原数据。",
+   "zh": "罗姆苏丹国"
+  }
+ },
+ "1300": {
+  "Great Khanate": {
+   "en": "Yuan dynasty",
+   "zh": "元朝"
+  },
+  "Khanate of the Golden Horde": {
+   "en": "Khanate of the Golden Horde",
+   "note": "原数据此处标为“保加尔汗国”（Bulgar Khanate），已按史实更正；疆界沿用原数据。",
+   "zh": "金帐汗国"
+  },
+  "Majapahit": {
+   "en": "Majapahit",
+   "note": "原数据此处标为“谏义里王国”（Kediri），已按史实更正；疆界沿用原数据。",
+   "zh": "满者伯夷"
+  },
+  "Sultanate of Rum": {
+   "en": "Sultanate of Rum",
+   "note": "原数据此处标为“塞尔柱王朝”（Seljuk Caliphate），已按史实更正；疆界沿用原数据。",
+   "zh": "罗姆苏丹国"
+  }
+ },
+ "1400": {
+  "Blue Horde": {
+   "en": "Blue Horde",
+   "note": "原数据此处标为“保加尔汗国”（Bulgar Khanate），已按史实更正；疆界沿用原数据。",
+   "zh": "蓝帐汗国"
+  },
+  "Burmese kingdoms": {
+   "en": "Burmese kingdoms",
+   "note": "原数据此处标为“蒲甘”（Pagan），已按史实更正；疆界沿用原数据。",
+   "zh": "缅甸诸王国"
+  },
+  "Great Khanate": {
+   "en": "Ming and Northern Yuan",
+   "note": "原数据把明朝和北元画成一个“大汗国”多边形，无法拆分，暂合称。",
+   "zh": "明朝与北元"
+  },
+  "Japan (Muromachi)": {
+   "en": "Japan (Muromachi shogunate)",
+   "note": "原数据此处标为“日本（镰仓幕府）”（Shogun Japan (Kamakura)），已按史实更正；疆界沿用原数据。",
+   "zh": "日本（室町幕府）"
+  },
+  "Majapahit": {
+   "en": "Majapahit",
+   "note": "原数据此处标为“谏义里王国”（Kediri），已按史实更正；疆界沿用原数据。",
+   "zh": "满者伯夷"
+  }
+ },
+ "1492": {
+  "Chagatai Khanate": {
+   "en": "Chagatai Khanate",
+   "note": "原数据此处的标注可能有误（待核实），暂按原标签翻译。",
+   "zh": "察合台汗国"
+  },
+  "Hawaiian chiefdoms": {
+   "en": "Hawaiian chiefdoms",
+   "note": "原数据此处标为“夏威夷王国”（Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)），已按史实更正；疆界沿用原数据。",
+   "zh": "夏威夷诸酋邦"
+  }
+ },
+ "1500": {
+  "Chagatai Khanate": {
+   "en": "Chagatai Khanate",
+   "note": "原数据此处的标注可能有误（待核实），暂按原标签翻译。",
+   "zh": "察合台汗国"
+  }
+ },
+ "1650": {
+  "Habsburg Monarchy": {
+   "en": "Habsburg Monarchy",
+   "note": "原数据此处标为“奥地利帝国”（Austrian Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "哈布斯堡君主国"
+  },
+  "Post-Ming Warlords": {
+   "en": "Southern Ming",
+   "zh": "南明"
+  },
+  "central Asian khanates": {
+   "en": "central Asian khanates",
+   "note": "原数据此处的标注可能有误（待核实），暂按原标签翻译。",
+   "zh": "中亚诸汗国"
+  }
+ },
+ "1700": {
+  "Habsburg Monarchy": {
+   "en": "Habsburg Monarchy",
+   "note": "原数据此处标为“奥地利帝国”（Austrian Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "哈布斯堡君主国"
+  },
+  "Manchu Empire": {
+   "en": "Manchu Empire",
+   "note": "原数据此处标为“荷属福尔摩沙”“明亡后诸军阀”（Dutch Formosa, Post-Ming Warlords），已按史实更正；疆界沿用原数据。",
+   "zh": "清朝"
+  },
+  "central Asian khanates": {
+   "en": "central Asian khanates",
+   "note": "原数据此处的标注可能有误（待核实），暂按原标签翻译。",
+   "zh": "中亚诸汗国"
+  }
+ },
+ "1715": {
+  "Habsburg Monarchy": {
+   "en": "Habsburg Monarchy",
+   "note": "原数据此处标为“奥地利帝国”（Austrian Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "哈布斯堡君主国"
+  },
+  "Kingdom of Great Britain": {
+   "en": "Kingdom of Great Britain",
+   "note": "原数据此处标为“英国”（United Kingdom），已按史实更正；疆界沿用原数据。",
+   "zh": "大不列颠王国"
+  }
+ },
+ "1783": {
+  "Habsburg Monarchy": {
+   "en": "Habsburg Monarchy",
+   "note": "原数据此处标为“奥地利帝国”（Austrian Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "哈布斯堡君主国"
+  },
+  "Kingdom of Great Britain": {
+   "en": "Kingdom of Great Britain",
+   "note": "原数据此处标为“英国”（United Kingdom），已按史实更正；疆界沿用原数据。",
+   "zh": "大不列颠王国"
+  }
+ },
+ "1800": {
+  "France": {
+   "en": "France",
+   "note": "原数据此处标为“奥属尼德兰”（Austrian Netherlands），已按史实更正；疆界沿用原数据。",
+   "zh": "法国"
+  },
+  "Kingdom of Great Britain": {
+   "en": "Kingdom of Great Britain",
+   "note": "原数据此处标为“英国”（United Kingdom），已按史实更正；疆界沿用原数据。",
+   "zh": "大不列颠王国"
+  }
+ },
+ "1871": {
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "Empire of Brazil": {
+   "en": "Empire of Brazil",
+   "note": "原数据此处标为“巴西王国”（Kingdom of Brazil），已按史实更正；疆界沿用原数据。",
+   "zh": "巴西帝国"
+  }
+ },
+ "1872": {
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "Empire of Brazil": {
+   "en": "Empire of Brazil",
+   "note": "原数据此处标为“巴西王国”（Kingdom of Brazil），已按史实更正；疆界沿用原数据。",
+   "zh": "巴西帝国"
+  }
+ },
+ "1873": {
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "Empire of Brazil": {
+   "en": "Empire of Brazil",
+   "note": "原数据此处标为“巴西王国”（Kingdom of Brazil），已按史实更正；疆界沿用原数据。",
+   "zh": "巴西帝国"
+  }
+ },
+ "1878": {
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "Empire of Brazil": {
+   "en": "Empire of Brazil",
+   "note": "原数据此处标为“巴西王国”（Kingdom of Brazil），已按史实更正；疆界沿用原数据。",
+   "zh": "巴西帝国"
+  }
+ },
+ "1879": {
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "Empire of Brazil": {
+   "en": "Empire of Brazil",
+   "note": "原数据此处标为“巴西王国”（Kingdom of Brazil），已按史实更正；疆界沿用原数据。",
+   "zh": "巴西帝国"
+  }
+ },
+ "1880": {
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "Empire of Brazil": {
+   "en": "Empire of Brazil",
+   "note": "原数据此处标为“巴西王国”（Kingdom of Brazil），已按史实更正；疆界沿用原数据。",
+   "zh": "巴西帝国"
+  }
+ },
+ "1900": {
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  }
+ },
+ "1914": {
+  "Basutoland": {
+   "en": "Basutoland",
+   "note": "原数据此处标为“莱索托”（Lesotho），已按史实更正；疆界沿用原数据。",
+   "zh": "巴苏陀兰"
+  },
+  "Bechuanaland": {
+   "en": "Bechuanaland",
+   "note": "原数据此处标为“博茨瓦纳”（Botswana），已按史实更正；疆界沿用原数据。",
+   "zh": "贝专纳"
+  },
+  "British Guiana": {
+   "en": "British Guiana",
+   "note": "原数据此处标为“圭亚那”（Guyana），已按史实更正；疆界沿用原数据。",
+   "zh": "英属圭亚那"
+  },
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "Nyasaland": {
+   "en": "Nyasaland",
+   "note": "原数据此处标为“马拉维”（Malawi），已按史实更正；疆界沿用原数据。",
+   "zh": "尼亚萨兰"
+  },
+  "Republic of China": {
+   "en": "Republic of China",
+   "note": "原数据此处标为“清朝”（Manchu Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "中华民国"
+  }
+ },
+ "1920": {
+  "Anglo-Egyptian Sudan": {
+   "en": "Anglo-Egyptian Sudan",
+   "note": "原数据此处标为“苏丹”（Sudan），已按史实更正；疆界沿用原数据。",
+   "zh": "英埃苏丹"
+  },
+  "Basutoland": {
+   "en": "Basutoland",
+   "note": "原数据此处标为“莱索托”（Lesotho），已按史实更正；疆界沿用原数据。",
+   "zh": "巴苏陀兰"
+  },
+  "Bechuanaland": {
+   "en": "Bechuanaland",
+   "note": "原数据此处标为“博茨瓦纳”（Botswana），已按史实更正；疆界沿用原数据。",
+   "zh": "贝专纳"
+  },
+  "Belgian Congo": {
+   "en": "Belgian Congo",
+   "note": "原数据此处标为“扎伊尔（比属）”（Zaire (Belgium)），已按史实更正；疆界沿用原数据。",
+   "zh": "比属刚果"
+  },
+  "British Guiana": {
+   "en": "British Guiana",
+   "note": "原数据此处标为“圭亚那”（Guyana），已按史实更正；疆界沿用原数据。",
+   "zh": "英属圭亚那"
+  },
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "British Malaya": {
+   "en": "British Malaya",
+   "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
+   "zh": "英属马来亚"
+  },
+  "Chinese Warlords": {
+   "en": "Republic of China (Beiyang)",
+   "zh": "中华民国（北洋政府）"
+  },
+  "Gold Coast": {
+   "en": "Gold Coast",
+   "note": "原数据此处标为“加纳”（Ghana），已按史实更正；疆界沿用原数据。",
+   "zh": "黄金海岸"
+  },
+  "Northern Rhodesia": {
+   "en": "Northern Rhodesia",
+   "note": "原数据此处标为“赞比亚”（Zambia），已按史实更正；疆界沿用原数据。",
+   "zh": "北罗得西亚"
+  },
+  "Nyasaland": {
+   "en": "Nyasaland",
+   "note": "原数据此处标为“马拉维”（Malawi），已按史实更正；疆界沿用原数据。",
+   "zh": "尼亚萨兰"
+  },
+  "Persia": {
+   "en": "Persia",
+   "note": "原数据此处标为“伊朗”（Iran），已按史实更正；疆界沿用原数据。",
+   "zh": "波斯"
+  },
+  "Portuguese Guinea": {
+   "en": "Portuguese Guinea",
+   "note": "原数据此处标为“几内亚比绍”（Guinea-Bissau），已按史实更正；疆界沿用原数据。",
+   "zh": "葡属几内亚"
+  },
+  "Southern Rhodesia": {
+   "en": "Southern Rhodesia",
+   "note": "原数据此处标为“津巴布韦”（Zimbabwe），已按史实更正；疆界沿用原数据。",
+   "zh": "南罗得西亚"
+  },
+  "Soviet Russia": {
+   "en": "Soviet Russia (RSFSR)",
+   "note": "原数据此处标为“苏联”（USSR），已按史实更正；疆界沿用原数据。",
+   "zh": "苏俄"
+  },
+  "Tanganyika": {
+   "en": "Tanganyika",
+   "note": "原数据此处标为“坦桑尼亚”（Tanzania, United Republic of），已按史实更正；疆界沿用原数据。",
+   "zh": "坦噶尼喀"
+  }
+ },
+ "1930": {
+  "Anglo-Egyptian Sudan": {
+   "en": "Anglo-Egyptian Sudan",
+   "note": "原数据此处标为“苏丹”（Sudan），已按史实更正；疆界沿用原数据。",
+   "zh": "英埃苏丹"
+  },
+  "Basutoland": {
+   "en": "Basutoland",
+   "note": "原数据此处标为“莱索托”（Lesotho），已按史实更正；疆界沿用原数据。",
+   "zh": "巴苏陀兰"
+  },
+  "Bechuanaland": {
+   "en": "Bechuanaland",
+   "note": "原数据此处标为“博茨瓦纳”（Botswana），已按史实更正；疆界沿用原数据。",
+   "zh": "贝专纳"
+  },
+  "Belgian Congo": {
+   "en": "Belgian Congo",
+   "note": "原数据此处标为“扎伊尔（比属）”（Zaire (Belgium)），已按史实更正；疆界沿用原数据。",
+   "zh": "比属刚果"
+  },
+  "British Guiana": {
+   "en": "British Guiana",
+   "note": "原数据此处标为“圭亚那”（Guyana），已按史实更正；疆界沿用原数据。",
+   "zh": "英属圭亚那"
+  },
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "British Malaya": {
+   "en": "British Malaya",
+   "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
+   "zh": "英属马来亚"
+  },
+  "Chinese Warlords": {
+   "en": "Republic of China",
+   "zh": "中华民国"
+  },
+  "Gold Coast": {
+   "en": "Gold Coast",
+   "note": "原数据此处标为“加纳”（Ghana），已按史实更正；疆界沿用原数据。",
+   "zh": "黄金海岸"
+  },
+  "Northern Rhodesia": {
+   "en": "Northern Rhodesia",
+   "note": "原数据此处标为“赞比亚”（Zambia），已按史实更正；疆界沿用原数据。",
+   "zh": "北罗得西亚"
+  },
+  "Nyasaland": {
+   "en": "Nyasaland",
+   "note": "原数据此处标为“马拉维”（Malawi），已按史实更正；疆界沿用原数据。",
+   "zh": "尼亚萨兰"
+  },
+  "Persia": {
+   "en": "Persia",
+   "note": "原数据此处标为“伊朗”（Iran），已按史实更正；疆界沿用原数据。",
+   "zh": "波斯"
+  },
+  "Portuguese Guinea": {
+   "en": "Portuguese Guinea",
+   "note": "原数据此处标为“几内亚比绍”（Guinea-Bissau），已按史实更正；疆界沿用原数据。",
+   "zh": "葡属几内亚"
+  },
+  "Southern Rhodesia": {
+   "en": "Southern Rhodesia",
+   "note": "原数据此处标为“津巴布韦”（Zimbabwe），已按史实更正；疆界沿用原数据。",
+   "zh": "南罗得西亚"
+  },
+  "Tanganyika": {
+   "en": "Tanganyika",
+   "note": "原数据此处标为“坦桑尼亚”（Tanzania, United Republic of），已按史实更正；疆界沿用原数据。",
+   "zh": "坦噶尼喀"
+  },
+  "USSR": {
+   "en": "USSR",
+   "note": "原数据此处标为“远东苏维埃社会主义共和国”“白俄罗斯”（Far Eastern SSR, White Russia），已按史实更正；疆界沿用原数据。",
+   "zh": "苏联"
+  },
+  "United Kingdom": {
+   "en": "United Kingdom",
+   "note": "原数据此处标为“大不列颠及爱尔兰联合王国”（United Kingdom of Great Britain and Ireland），已按史实更正；疆界沿用原数据。",
+   "zh": "英国"
+  }
+ },
+ "1938": {
+  "Anglo-Egyptian Sudan": {
+   "en": "Anglo-Egyptian Sudan",
+   "note": "原数据此处标为“苏丹”（Sudan），已按史实更正；疆界沿用原数据。",
+   "zh": "英埃苏丹"
+  },
+  "Basutoland": {
+   "en": "Basutoland",
+   "note": "原数据此处标为“莱索托”（Lesotho），已按史实更正；疆界沿用原数据。",
+   "zh": "巴苏陀兰"
+  },
+  "Bechuanaland": {
+   "en": "Bechuanaland",
+   "note": "原数据此处标为“博茨瓦纳”（Botswana），已按史实更正；疆界沿用原数据。",
+   "zh": "贝专纳"
+  },
+  "British Guiana": {
+   "en": "British Guiana",
+   "note": "原数据此处标为“圭亚那”（Guyana），已按史实更正；疆界沿用原数据。",
+   "zh": "英属圭亚那"
+  },
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "British Malaya": {
+   "en": "British Malaya",
+   "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
+   "zh": "英属马来亚"
+  },
+  "Chinese warlords": {
+   "en": "Republic of China",
+   "zh": "中华民国"
+  },
+  "Mandatory Palestine (GB)": {
+   "en": "Mandatory Palestine (GB)",
+   "note": "原数据此处标为“以色列”（Israel），已按史实更正；疆界沿用原数据。",
+   "zh": "英属巴勒斯坦托管地"
+  },
+  "Nyasaland": {
+   "en": "Nyasaland",
+   "note": "原数据此处标为“马拉维”（Malawi），已按史实更正；疆界沿用原数据。",
+   "zh": "尼亚萨兰"
+  },
+  "Portuguese Guinea": {
+   "en": "Portuguese Guinea",
+   "note": "原数据此处标为“几内亚比绍”（Guinea-Bissau），已按史实更正；疆界沿用原数据。",
+   "zh": "葡属几内亚"
+  },
+  "Tanganyika": {
+   "en": "Tanganyika",
+   "note": "原数据此处标为“坦桑尼亚”（Tanzania, United Republic of），已按史实更正；疆界沿用原数据。",
+   "zh": "坦噶尼喀"
+  }
+ },
+ "1945": {
+  "Anglo-Egyptian Sudan": {
+   "en": "Anglo-Egyptian Sudan",
+   "note": "原数据此处标为“苏丹”（Sudan），已按史实更正；疆界沿用原数据。",
+   "zh": "英埃苏丹"
+  },
+  "Basutoland": {
+   "en": "Basutoland",
+   "note": "原数据此处标为“莱索托”（Lesotho），已按史实更正；疆界沿用原数据。",
+   "zh": "巴苏陀兰"
+  },
+  "Bechuanaland": {
+   "en": "Bechuanaland",
+   "note": "原数据此处标为“博茨瓦纳”（Botswana），已按史实更正；疆界沿用原数据。",
+   "zh": "贝专纳"
+  },
+  "Belgian Congo": {
+   "en": "Belgian Congo",
+   "note": "原数据此处标为“扎伊尔”（Zaire），已按史实更正；疆界沿用原数据。",
+   "zh": "比属刚果"
+  },
+  "British Guiana": {
+   "en": "British Guiana",
+   "note": "原数据此处标为“圭亚那”（Guyana），已按史实更正；疆界沿用原数据。",
+   "zh": "英属圭亚那"
+  },
+  "British Honduras": {
+   "en": "British Honduras",
+   "note": "原数据此处标为“伯利兹”（Belize），已按史实更正；疆界沿用原数据。",
+   "zh": "英属洪都拉斯"
+  },
+  "British Malaya": {
+   "en": "British Malaya",
+   "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
+   "zh": "英属马来亚"
+  },
+  "China": {
+   "en": "Republic of China",
+   "zh": "中华民国"
+  },
+  "Dahomey": {
+   "en": "Dahomey",
+   "note": "原数据此处标为“贝宁”（Benin），已按史实更正；疆界沿用原数据。",
+   "zh": "达荷美"
+  },
+  "French Sudan": {
+   "en": "French Sudan",
+   "note": "原数据此处标为“马里”（Mali），已按史实更正；疆界沿用原数据。",
+   "zh": "法属苏丹"
+  },
+  "Mandatory Palestine (GB)": {
+   "en": "Mandatory Palestine (GB)",
+   "note": "原数据此处标为“以色列”（Israel），已按史实更正；疆界沿用原数据。",
+   "zh": "英属巴勒斯坦托管地"
+  },
+  "South West Africa": {
+   "en": "South West Africa",
+   "note": "原数据此处标为“纳米比亚”（Namibia），已按史实更正；疆界沿用原数据。",
+   "zh": "西南非洲"
+  },
+  "Tanganyika": {
+   "en": "Tanganyika",
+   "note": "原数据此处标为“坦桑尼亚”（Tanzania, United Republic of），已按史实更正；疆界沿用原数据。",
+   "zh": "坦噶尼喀"
+  },
+  "Transjordan": {
+   "en": "Transjordan",
+   "note": "原数据此处标为“约旦”（Jordan），已按史实更正；疆界沿用原数据。",
+   "zh": "外约旦"
+  },
+  "Trucial Oman": {
+   "en": "Trucial Oman",
+   "note": "原数据此处标为“阿联酋”（United Arab Emirates），已按史实更正；疆界沿用原数据。",
+   "zh": "特鲁西尔阿曼"
+  },
+  "Upper Volta": {
+   "en": "Upper Volta",
+   "note": "原数据此处标为“布基纳法索”（Burkina Faso），已按史实更正；疆界沿用原数据。",
+   "zh": "上沃尔特"
+  }
+ },
+ "1960": {
+  "Basutoland": {
+   "en": "Basutoland",
+   "note": "原数据此处标为“莱索托”（Lesotho），已按史实更正；疆界沿用原数据。",
+   "zh": "巴苏陀兰"
+  },
+  "Bechuanaland": {
+   "en": "Bechuanaland",
+   "note": "原数据此处标为“博茨瓦纳”（Botswana），已按史实更正；疆界沿用原数据。",
+   "zh": "贝专纳"
+  },
+  "British Guiana": {
+   "en": "British Guiana",
+   "note": "原数据此处标为“圭亚那”（Guyana），已按史实更正；疆界沿用原数据。",
+   "zh": "英属圭亚那"
+  },
+  "Congo (Léopoldville)": {
+   "en": "Congo (Léopoldville)",
+   "note": "原数据此处标为“扎伊尔”（Zaire），已按史实更正；疆界沿用原数据。",
+   "zh": "刚果（利奥波德维尔）"
+  },
+  "Dahomey": {
+   "en": "Dahomey",
+   "note": "原数据此处标为“贝宁”（Benin），已按史实更正；疆界沿用原数据。",
+   "zh": "达荷美"
+  },
+  "Portuguese Guinea": {
+   "en": "Portuguese Guinea",
+   "note": "原数据此处标为“几内亚比绍”（Guinea-Bissau），已按史实更正；疆界沿用原数据。",
+   "zh": "葡属几内亚"
+  },
+  "South West Africa": {
+   "en": "South West Africa",
+   "note": "原数据此处标为“纳米比亚”（Namibia），已按史实更正；疆界沿用原数据。",
+   "zh": "西南非洲"
+  },
+  "Tanganyika": {
+   "en": "Tanganyika",
+   "note": "原数据此处标为“坦桑尼亚”（Tanzania, United Republic of），已按史实更正；疆界沿用原数据。",
+   "zh": "坦噶尼喀"
+  },
+  "Trucial Oman": {
+   "en": "Trucial Oman",
+   "note": "原数据此处标为“阿联酋”（United Arab Emirates），已按史实更正；疆界沿用原数据。",
+   "zh": "特鲁西尔阿曼"
+  },
+  "Upper Volta": {
+   "en": "Upper Volta",
+   "note": "原数据此处标为“布基纳法索”（Burkina Faso），已按史实更正；疆界沿用原数据。",
+   "zh": "上沃尔特"
+  }
+ },
+ "200": {
+  "Han": {
+   "en": "Eastern Han",
+   "zh": "东汉"
+  }
+ },
+ "2000": {
+  "Democratic Republic of the Congo": {
+   "en": "Democratic Republic of the Congo",
+   "note": "原数据此处标为“扎伊尔”（Zaire），已按史实更正；疆界沿用原数据。",
+   "zh": "刚果民主共和国"
+  }
+ },
+ "2010": {
+  "Democratic Republic of the Congo": {
+   "en": "Democratic Republic of the Congo",
+   "note": "原数据此处标为“扎伊尔”（Zaire），已按史实更正；疆界沿用原数据。",
+   "zh": "刚果民主共和国"
+  }
+ },
+ "2012": {
+  "Democratic Republic of the Congo": {
+   "en": "Democratic Republic of the Congo",
+   "note": "原数据此处标为“扎伊尔”（Zaire），已按史实更正；疆界沿用原数据。",
+   "zh": "刚果民主共和国"
+  }
+ },
+ "300": {
+  "Jin": {
+   "en": "Western Jin",
+   "zh": "西晋"
+  }
+ },
+ "400": {
+  "Jin": {
+   "en": "Eastern Jin",
+   "zh": "东晋"
+  }
+ },
+ "500": {
+  "Southern Qi": {
+   "en": "Southern Qi",
+   "note": "原数据此处标为“晋朝”（Jin Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "南齐"
+  }
+ },
+ "700": {
+  "Koguryo": {
+   "en": "Balhae",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。",
+   "zh": "渤海国"
+  },
+  "Silla": {
+   "en": "Silla",
+   "note": "原数据此处标为“百济”（Paekche），已按史实更正；疆界沿用原数据。",
+   "zh": "新罗"
+  },
+  "Tang Empire": {
+   "en": "Tang Empire",
+   "note": "原数据此处标为“隋朝”（Sui Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "唐朝"
+  },
+  "Umayyad Caliphate": {
+   "en": "Umayyad Caliphate",
+   "note": "原数据此处标为“萨珊王朝”“萨珊附庸”（Sasanian Empire, Sasanian dependencies），已按史实更正；疆界沿用原数据。",
+   "zh": "倭马亚王朝"
+  }
+ },
+ "900": {
+  "Tibet": {
+   "en": "Tibet",
+   "note": "原数据此处标为“吐蕃”（Tibetan Empire），已按史实更正；疆界沿用原数据。",
+   "zh": "西藏"
   }
  }
 }

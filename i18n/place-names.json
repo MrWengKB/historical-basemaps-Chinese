@@ -787,6 +787,10 @@
   "en": "Ayuukjä'äy (Mixe)",
   "zh": "米塞人"
  },
+ "Ayyubid Sultanate": {
+  "en": "Ayyubid Sultanate",
+  "zh": "阿尤布王朝"
+ },
  "Azandes": {
   "en": "Azandes",
   "zh": "赞德人"
@@ -1014,6 +1018,10 @@
  "Beaver Lake Cree": {
   "en": "Beaver Lake Cree",
   "zh": "比弗湖克里人"
+ },
+ "Bechuanaland": {
+  "en": "Bechuanaland",
+  "zh": "贝专纳"
  },
  "Bedouins": {
   "en": "Bedouins",
@@ -1282,6 +1290,14 @@
  "British Guiana": {
   "en": "British Guiana",
   "zh": "英属圭亚那"
+ },
+ "British Honduras": {
+  "en": "British Honduras",
+  "zh": "英属洪都拉斯"
+ },
+ "British Malaya": {
+  "en": "British Malaya",
+  "zh": "英属马来亚"
  },
  "British Protectorate": {
   "en": "British Protectorate",
@@ -2139,6 +2155,10 @@
   "en": "Congo (France)",
   "zh": "刚果（法属）"
  },
+ "Congo (Léopoldville)": {
+  "en": "Congo (Léopoldville)",
+  "zh": "刚果（利奥波德维尔）"
+ },
  "Conoy": {
   "en": "Conoy",
   "zh": "科诺伊人"
@@ -2335,6 +2355,10 @@
   "en": "Dakeł Keyoh (ᑕᗸᒡ ᗲᘏᑋ)",
   "zh": "达克尔领地"
  },
+ "Dali Kingdom": {
+  "en": "Dali Kingdom",
+  "zh": "大理国"
+ },
  "Damot": {
   "en": "Damot",
   "zh": "达莫特"
@@ -2414,6 +2438,10 @@
  "Delaware": {
   "en": "Delaware",
   "zh": "特拉华人"
+ },
+ "Democratic Republic of the Congo": {
+  "en": "Democratic Republic of the Congo",
+  "zh": "刚果民主共和国"
  },
  "Dena'ina Ełnena": {
   "en": "Dena'ina Ełnena",
@@ -2771,6 +2799,10 @@
   "en": "Empire of Alexander",
   "zh": "亚历山大帝国"
  },
+ "Empire of Brazil": {
+  "en": "Empire of Brazil",
+  "zh": "巴西帝国"
+ },
  "Empire of Ghana": {
   "en": "Empire of Ghana",
   "zh": "加纳帝国"
@@ -3026,6 +3058,10 @@
  "French Somaliland": {
   "en": "French Somaliland",
   "zh": "法属索马里兰"
+ },
+ "French Sudan": {
+  "en": "French Sudan",
+  "zh": "法属苏丹"
  },
  "French West Africa": {
   "en": "French West Africa",
@@ -3639,6 +3675,10 @@
   "en": "Habsburg Austria",
   "zh": "哈布斯堡奥地利"
  },
+ "Habsburg Monarchy": {
+  "en": "Habsburg Monarchy",
+  "zh": "哈布斯堡君主国"
+ },
  "Habsburg Netherlands": {
   "en": "Habsburg Netherlands",
   "zh": "哈布斯堡尼德兰"
@@ -3742,6 +3782,10 @@
  "Havasupai": {
   "en": "Havasupai",
   "zh": "哈瓦苏派人"
+ },
+ "Hawaiian chiefdoms": {
+  "en": "Hawaiian chiefdoms",
+  "zh": "夏威夷诸酋邦"
  },
  "Heiltsuk": {
   "en": "Heiltsuk",
@@ -4311,6 +4355,10 @@
   "en": "Japan",
   "zh": "日本"
  },
+ "Japan (Muromachi)": {
+  "en": "Japan (Muromachi shogunate)",
+  "zh": "日本（室町幕府）"
+ },
  "Japan (USA)": {
   "en": "Japan (USA)",
   "zh": "日本（美占）"
@@ -4406,6 +4454,10 @@
  "Jupaú (Kawahib)": {
   "en": "Jupaú (Kawahib)",
   "zh": "茹帕乌人（卡瓦希布人）"
+ },
+ "Jurchen Jin": {
+  "en": "Jin dynasty (Jurchen)",
+  "zh": "金朝"
  },
  "Jurruru": {
   "en": "Jurruru",
@@ -4966,6 +5018,10 @@
  "Kingdom of Georgia": {
   "en": "Kingdom of Georgia",
   "zh": "格鲁吉亚王国"
+ },
+ "Kingdom of Great Britain": {
+  "en": "Kingdom of Great Britain",
+  "zh": "大不列颠王国"
  },
  "Kingdom of Hawaii": {
   "en": "Kingdom of Hawaii",
@@ -5810,6 +5866,10 @@
  "Maize farmers": {
   "en": "Maize farmers",
   "zh": "玉米种植者"
+ },
+ "Majapahit": {
+  "en": "Majapahit",
+  "zh": "满者伯夷"
  },
  "Makah": {
   "en": "Makah",
@@ -8703,6 +8763,10 @@
   "en": "Rembarnga",
   "zh": "伦巴恩加人"
  },
+ "Republic of China": {
+  "en": "Republic of China",
+  "zh": "中华民国"
+ },
  "Republic of Kraków": {
   "en": "Republic of Kraków",
   "zh": "克拉科夫共和国"
@@ -9463,6 +9527,10 @@
   "en": "Sindh",
   "zh": "信德"
  },
+ "Singhasari": {
+  "en": "Singhasari",
+  "zh": "新柯沙里王国"
+ },
  "Sinhalese kingdom": {
   "en": "Sinhalese kingdom",
   "zh": "僧伽罗王国"
@@ -9631,6 +9699,10 @@
   "en": "South Sudan",
   "zh": "南苏丹"
  },
+ "South West Africa": {
+  "en": "South West Africa",
+  "zh": "西南非洲"
+ },
  "Southeastern Pomo": {
   "en": "Southeastern Pomo",
   "zh": "东南波莫人"
@@ -9647,6 +9719,10 @@
   "en": "Southern Pomo",
   "zh": "南波莫人"
  },
+ "Southern Qi": {
+  "en": "Southern Qi",
+  "zh": "南齐"
+ },
  "Southern Rhodesia": {
   "en": "Southern Rhodesia",
   "zh": "南罗得西亚"
@@ -9654,6 +9730,10 @@
  "Southern Xiongnu": {
   "en": "Southern Xiongnu",
   "zh": "南匈奴"
+ },
+ "Soviet Russia": {
+  "en": "Soviet Russia (RSFSR)",
+  "zh": "苏俄"
  },
  "Spain": {
   "en": "Spain",
@@ -9762,6 +9842,10 @@
  "Sultanate of Delhi": {
   "en": "Sultanate of Delhi",
   "zh": "德里苏丹国"
+ },
+ "Sultanate of Rum": {
+  "en": "Sultanate of Rum",
+  "zh": "罗姆苏丹国"
  },
  "Sultanate of Utetera": {
   "en": "Sultanate of Utetera",
@@ -9994,6 +10078,10 @@
  "Tang Empire": {
   "en": "Tang Empire",
   "zh": "唐朝"
+ },
+ "Tanganyika": {
+  "en": "Tanganyika",
+  "zh": "坦噶尼喀"
  },
  "Tanimuka": {
   "en": "Tanimuka",
@@ -10391,6 +10479,10 @@
   "en": "Touareg",
   "zh": "图阿雷格人"
  },
+ "Transjordan": {
+  "en": "Transjordan",
+  "zh": "外约旦"
+ },
  "Transvaal": {
   "en": "Transvaal",
   "zh": "德兰士瓦"
@@ -10758,6 +10850,10 @@
  "Upper Tanana": {
   "en": "Upper Tanana",
   "zh": "上塔纳纳人"
+ },
+ "Upper Volta": {
+  "en": "Upper Volta",
+  "zh": "上沃尔特"
  },
  "Ur": {
   "en": "Ur",
