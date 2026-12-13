@@ -1,0 +1,33 @@
+:root{--bg:#f4efe4;--card:#fff;--ink:#2b2118;--muted:#7b6c5c;--line:#e0d5c2;--accent:#7a3e1d;--sea:#cfe3ea;--border:#6d5a48}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1713;--card:#24201b;--ink:#efe6d8;--muted:#a69683;--line:#3a332b;--accent:#e0965f;--sea:#1d2c33;--border:#8f7c69}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+body{display:flex;flex-direction:column}
+button,select{font:inherit;color:inherit}
+.top{display:flex;align-items:center;gap:8px;padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top));background:var(--card);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:6px;margin-right:auto}
+.brand h1{font-size:17px;margin:0}
+.yearbar{display:flex;align-items:center;gap:4px}
+.yearbar select{padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);min-width:120px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 10px;cursor:pointer;min-width:34px}
+.btn:disabled{opacity:.4;cursor:default}
+.lang{border-color:var(--accent);color:var(--accent);font-weight:600;border-radius:999px}
+#map{flex:1;position:relative;overflow:hidden;background:var(--sea);touch-action:none}
+#map svg{width:100%;height:100%;display:block;cursor:grab}
+#map svg:active{cursor:grabbing}
+.land{stroke:var(--border);stroke-width:.5;vector-effect:non-scaling-stroke}
+.land:hover{filter:brightness(1.08)}
+.land.sel{stroke:#000;stroke-width:1.6}
+.graticule{fill:none;stroke:rgba(0,0,0,.08);vector-effect:non-scaling-stroke}
+.sphere{fill:var(--sea)}
+.lbl{font-weight:600;fill:#2b2118;paint-order:stroke;stroke:rgba(255,255,255,.75);stroke-width:2.5px;stroke-linejoin:round;pointer-events:none;text-anchor:middle;dominant-baseline:middle}
+.status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);pointer-events:none}
+.info{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.info[hidden]{display:none}
+.info b{font-size:15px}
+.info small{display:block;color:var(--muted)}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}
+.foot{padding:6px 12px;padding-bottom:max(6px,env(safe-area-inset-bottom));font-size:11.5px;color:var(--muted);background:var(--card);border-top:1px solid var(--line)}
+.foot a{color:inherit}
+body.embed .brand{display:none}
+@media (max-width:560px){.brand h1{font-size:15px}.yearbar select{min-width:0}}

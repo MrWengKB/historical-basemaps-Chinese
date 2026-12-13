@@ -1,3 +1,16 @@
+# 历史疆域地图（中文版）· historical-basemaps-Chinese
+
+**在线浏览 / Live viewer:** https://mrwengkb.github.io/historical-basemaps-Chinese/ （`?year=1000&lang=en&embed=1` 可指定年份、语言和嵌入模式）
+
+This is a fork of [aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps) by André Ourednik and contributors, licensed under the [GNU GPL v3](LICENSE). Changes in this fork (also GPL-3.0):
+
+- `i18n/place-names.json` / `.csv`: Chinese–English names for every polity in the maps.
+- `index.html`, `style.css`, `js/`, `favicon.svg`: a bilingual map viewer with a year selector.
+
+The original README follows.
+
+---
+
 # Historical boundaries of world countries and cultural regions
 
 ![world 1880 DRAFT ROUGH](img/historicalmaps-leaflet.png)
