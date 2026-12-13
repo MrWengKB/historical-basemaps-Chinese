@@ -18,10 +18,10 @@
   }
  },
  "-300": {
-  "Roman Republic": {
-   "en": "Roman Republic",
-   "note": "原数据此处标为“意大利”（Italy），已按史实更正；疆界沿用原数据。",
-   "zh": "罗马共和国"
+  "Italy": {
+   "en": "Italy",
+   "note": "原数据此处的标注可能有误（待核实）：当时罗马共和国尚未统一意大利。",
+   "zh": "意大利"
   }
  },
  "-400": {
@@ -404,9 +404,9 @@
    "zh": "英属洪都拉斯"
   },
   "British Malaya": {
-   "en": "British Malaya",
+   "en": "British Malaya, Sarawak and North Borneo",
    "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
-   "zh": "英属马来亚"
+   "zh": "英属马来亚及婆罗洲北部"
   },
   "Chinese Warlords": {
    "en": "Republic of China (Beiyang)",
@@ -485,9 +485,9 @@
    "zh": "英属洪都拉斯"
   },
   "British Malaya": {
-   "en": "British Malaya",
+   "en": "British Malaya, Sarawak and North Borneo",
    "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
-   "zh": "英属马来亚"
+   "zh": "英属马来亚及婆罗洲北部"
   },
   "Chinese Warlords": {
    "en": "Republic of China",
@@ -566,9 +566,9 @@
    "zh": "英属洪都拉斯"
   },
   "British Malaya": {
-   "en": "British Malaya",
+   "en": "British Malaya, Sarawak and North Borneo",
    "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
-   "zh": "英属马来亚"
+   "zh": "英属马来亚及婆罗洲北部"
   },
   "Chinese warlords": {
    "en": "Republic of China",
@@ -627,9 +627,14 @@
    "zh": "英属洪都拉斯"
   },
   "British Malaya": {
-   "en": "British Malaya",
+   "en": "British Malaya, Sarawak and North Borneo",
    "note": "原数据此处标为“马来西亚”（Malaysia），已按史实更正；疆界沿用原数据。",
-   "zh": "英属马来亚"
+   "zh": "英属马来亚及婆罗洲北部"
+  },
+  "Burkina Faso": {
+   "en": "Upper Volta area",
+   "note": "原数据标为“布基纳法索”（1984年才改此名）。法属上沃尔特在1932–1947年间被撤销、分属科特迪瓦、法属苏丹和尼日尔，此处仅作地区名称。",
+   "zh": "上沃尔特地区"
   },
   "China": {
    "en": "Republic of China",
@@ -669,11 +674,6 @@
    "en": "Trucial Oman",
    "note": "原数据此处标为“阿联酋”（United Arab Emirates），已按史实更正；疆界沿用原数据。",
    "zh": "特鲁西尔阿曼"
-  },
-  "Upper Volta": {
-   "en": "Upper Volta",
-   "note": "原数据此处标为“布基纳法索”（Burkina Faso），已按史实更正；疆界沿用原数据。",
-   "zh": "上沃尔特"
   }
  },
  "1960": {

@@ -6,7 +6,6 @@ Labels (`NAME`/`SUBJECTO`/`PARTOF`) were changed in these maps. No coordinates w
 |---|---|---|
 | -400 | Proto-Thai cultures | Northern Rong-Di tribes (Linhu, Loufan, Donghu) |
 | -400 | Xiongnu | Proto-Altaic pastoralists |
-| -300 | Italy | Roman Republic |
 | 500 | Jin Empire | Southern Qi |
 | 700 | Paekche | Silla |
 | 700 | Sasanian Empire | Umayyad Caliphate |
@@ -106,7 +105,6 @@ Labels (`NAME`/`SUBJECTO`/`PARTOF`) were changed in these maps. No coordinates w
 | 1945 | Belize | British Honduras |
 | 1945 | Benin | Dahomey |
 | 1945 | Botswana | Bechuanaland |
-| 1945 | Burkina Faso | Upper Volta |
 | 1945 | Guyana | British Guiana |
 | 1945 | Israel | Mandatory Palestine (GB) |
 | 1945 | Jordan | Transjordan |
