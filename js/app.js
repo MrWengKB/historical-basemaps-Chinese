@@ -35,11 +35,17 @@
   state.idx = Number.isFinite(reqYear) ? nearestIdx(reqYear) : 0;
 
   // ---------- names ----------
-  let NAMES = {};
+  // place-names.json: one entry per upstream name. place-names-by-year.json: per-map overrides where
+  // the same upstream label needs a period-specific name (e.g. "Great Khanate" in 1279 -> 元朝).
+  let NAMES = {}, BYYEAR = {};
+  const entry = (raw) => {
+    const k = String(raw).trim();
+    return (BYYEAR[MAPS[state.idx][0]] || {})[k] || NAMES[k];
+  };
   const nameOf = (raw, lang = state.lang) => {
     if (!raw) return '';
-    const e = NAMES[String(raw).trim()];
-    return (e && e[lang]) || raw;
+    const e = entry(raw), b = NAMES[String(raw).trim()];
+    return (e && e[lang]) || (b && b[lang]) || raw;
   };
 
   // ---------- map ----------
@@ -132,6 +138,8 @@
     let html = `<b>${esc(nameOf(p.NAME))}</b><small>${esc(nameOf(p.NAME, O))}</small>`;
     if (p.SUBJECTO && p.SUBJECTO !== p.NAME) html += `<small>${esc(t('part'))}：${esc(nameOf(p.SUBJECTO))}</small>`;
     else if (p.PARTOF && p.PARTOF !== p.NAME) html += `<small>${esc(t('of'))}：${esc(nameOf(p.PARTOF))}</small>`;
+    const e = entry(p.NAME);
+    if (e && e.note && L === 'zh') html += `<small>⚠ ${esc(e.note)}</small>`;
     info.innerHTML = html; info.hidden = false;
   }
 
@@ -194,6 +202,7 @@
   window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { size(); if (features.length) drawBase(); }, 150); });
 
   renderStatic(); size();
-  fetch('i18n/place-names.json').then(r => r.json()).then(j => { NAMES = j; drawLabels(); select(selected); }).catch(console.error);
+  Promise.all(['i18n/place-names.json', 'i18n/place-names-by-year.json'].map(u => fetch(u).then(r => r.json())))
+    .then(([a, b]) => { NAMES = a; BYYEAR = b; drawLabels(); select(selected); }).catch(console.error);
   show(state.idx);
 })();

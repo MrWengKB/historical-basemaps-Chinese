@@ -12,6 +12,12 @@
   encodings in the source data are corrected here (e.g. `Arag�n` → Aragón,
   `Scottalnd` → Scotland).
 
+`place-names-by-year.json` holds per-map overrides, keyed by map year then upstream name,
+for labels whose correct Chinese name depends on the period (e.g. `Great Khanate` in 1279 →
+元朝, `Han` in 100 → 东汉) or where the upstream label is wrong for that year (e.g. `Sui Empire`
+in 700 → 唐朝, `White Russia` in 1930 → 苏联). Those carry a `note`; the borders themselves are
+unchanged upstream data. Look up the by-year file first, then fall back to `place-names.json`.
+
 Usage (JS):
 
 ```js

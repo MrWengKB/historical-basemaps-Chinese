@@ -1897,11 +1897,11 @@
  },
  "Chinese Warlords": {
   "en": "Chinese Warlords",
-  "zh": "中国军阀"
+  "zh": "中华民国（军阀割据）"
  },
  "Chinese warlords": {
   "en": "Chinese warlords",
-  "zh": "中国军阀"
+  "zh": "中华民国（军阀割据）"
  },
  "Chinook": {
   "en": "Chinook",
@@ -4085,7 +4085,7 @@
  },
  "Imperial Japan (Fujiwara)": {
   "en": "Imperial Japan (Fujiwara)",
-  "zh": "日本（藤原氏）"
+  "zh": "日本（平安时代）"
  },
  "In-SHUCK-ch": {
   "en": "In-SHUCK-ch",
@@ -5909,7 +5909,7 @@
  },
  "Manchuria": {
   "en": "Manchuria",
-  "zh": "满洲"
+  "zh": "东北（满洲）"
  },
  "Mandan": {
   "en": "Mandan",
@@ -6381,7 +6381,7 @@
  },
  "Middag Kingdom": {
   "en": "Middag Kingdom",
-  "zh": "米达格王国"
+  "zh": "大肚王国"
  },
  "Milan": {
   "en": "Milan",
@@ -6577,7 +6577,7 @@
  },
  "Mongols": {
   "en": "Mongols",
-  "zh": "蒙古人"
+  "zh": "蒙古诸部"
  },
  "Monqui": {
   "en": "Monqui",
@@ -9444,8 +9444,8 @@
   "zh": "锡莱茨人"
  },
  "Silia": {
-  "en": "Silia",
-  "zh": "西利亚"
+  "en": "Silla",
+  "zh": "新罗"
  },
  "Silla": {
   "en": "Silla",

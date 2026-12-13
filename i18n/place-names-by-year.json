@@ -1,0 +1,218 @@
+{
+ "-200": {
+  "Han Empire": {
+   "zh": "西汉",
+   "en": "Western Han"
+  }
+ },
+ "-100": {
+  "Han Empire": {
+   "zh": "西汉",
+   "en": "Western Han"
+  }
+ },
+ "-1": {
+  "Han": {
+   "zh": "西汉",
+   "en": "Western Han"
+  }
+ },
+ "100": {
+  "Han": {
+   "zh": "东汉",
+   "en": "Eastern Han"
+  }
+ },
+ "200": {
+  "Han": {
+   "zh": "东汉",
+   "en": "Eastern Han"
+  }
+ },
+ "300": {
+  "Jin": {
+   "zh": "西晋",
+   "en": "Western Jin"
+  }
+ },
+ "400": {
+  "Jin": {
+   "zh": "东晋",
+   "en": "Eastern Jin"
+  }
+ },
+ "500": {
+  "Jin Empire": {
+   "zh": "南齐",
+   "en": "Southern Qi",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "700": {
+  "Sui Empire": {
+   "zh": "唐朝",
+   "en": "Tang dynasty",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  },
+  "Paekche": {
+   "zh": "新罗",
+   "en": "Silla",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  },
+  "Koguryo": {
+   "zh": "渤海国",
+   "en": "Balhae",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "1000": {
+  "Song Empire": {
+   "zh": "北宋",
+   "en": "Northern Song"
+  },
+  "Korea": {
+   "zh": "高丽",
+   "en": "Goryeo"
+  },
+  "Nan Chao": {
+   "zh": "大理国",
+   "en": "Dali Kingdom"
+  }
+ },
+ "1100": {
+  "Song Empire": {
+   "zh": "北宋",
+   "en": "Northern Song"
+  },
+  "Korea": {
+   "zh": "高丽",
+   "en": "Goryeo"
+  },
+  "Nan Chao": {
+   "zh": "大理国",
+   "en": "Dali Kingdom"
+  }
+ },
+ "1200": {
+  "Song Empire": {
+   "zh": "南宋",
+   "en": "Southern Song"
+  },
+  "Nan Chao": {
+   "zh": "大理国",
+   "en": "Dali Kingdom"
+  },
+  "Liao": {
+   "zh": "金朝",
+   "en": "Jin dynasty (Jurchen)",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "1279": {
+  "Great Khanate": {
+   "zh": "元朝",
+   "en": "Yuan dynasty"
+  }
+ },
+ "1300": {
+  "Great Khanate": {
+   "zh": "元朝",
+   "en": "Yuan dynasty"
+  }
+ },
+ "1400": {
+  "Great Khanate": {
+   "zh": "明朝",
+   "en": "Ming dynasty",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  },
+  "Shogun Japan (Kamakura)": {
+   "zh": "日本（室町幕府）",
+   "en": "Japan (Muromachi shogunate)",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "1492": {
+  "Chagatai Khanate": {
+   "zh": "北元与察合台汗国",
+   "en": "Northern Yuan and Chagatai Khanate",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "1500": {
+  "Chagatai Khanate": {
+   "zh": "北元与察合台汗国",
+   "en": "Northern Yuan and Chagatai Khanate",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "1650": {
+  "Post-Ming Warlords": {
+   "zh": "南明",
+   "en": "Southern Ming"
+  },
+  "central Asian khanates": {
+   "zh": "蒙古及中亚诸汗国",
+   "en": "Mongol and Central Asian khanates"
+  }
+ },
+ "1700": {
+  "Post-Ming Warlords": {
+   "zh": "清朝",
+   "en": "Qing dynasty",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  },
+  "Dutch Formosa": {
+   "zh": "清朝（台湾）",
+   "en": "Qing Taiwan",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  },
+  "central Asian khanates": {
+   "zh": "蒙古及中亚诸汗国",
+   "en": "Mongol and Central Asian khanates"
+  }
+ },
+ "1914": {
+  "Manchu Empire": {
+   "zh": "中华民国",
+   "en": "Republic of China",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "1920": {
+  "Chinese Warlords": {
+   "zh": "中华民国（北洋政府）",
+   "en": "Republic of China (Beiyang)"
+  }
+ },
+ "1930": {
+  "Chinese Warlords": {
+   "zh": "中华民国",
+   "en": "Republic of China"
+  },
+  "White Russia": {
+   "zh": "苏联",
+   "en": "Soviet Union",
+   "note": "原数据此处标注有误，已按当时实际政权更正名称；疆界仍沿用原数据。"
+  }
+ },
+ "1938": {
+  "Chinese warlords": {
+   "zh": "中华民国",
+   "en": "Republic of China"
+  }
+ },
+ "1945": {
+  "China": {
+   "zh": "中华民国",
+   "en": "Republic of China"
+  }
+ },
+ "-400": {
+  "Proto-Thai cultures": {
+   "zh": "周诸侯国（北部）",
+   "en": "Zhou states (north)",
+   "note": "原数据在此误标为“原始泰文化”，按当时华北实际情况更正名称；疆界仍沿用原数据。"
+  }
+ }
+}
